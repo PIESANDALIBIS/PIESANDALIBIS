@@ -3,7 +3,7 @@
 
 Artyem/Soup.  C+h  enc  &  w2i
 
-He/him  only,  I  am  a  heterosexual  man
+He/him  only  +  waxwell fullfic
 
 Rentry  is  a  [wip](https://rentry.co/wipd)
 
